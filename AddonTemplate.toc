@@ -1,0 +1,12 @@
+## Interface: 30300
+## Title: AddonTemplate
+## Notes: A quick addon template for WoW 3.3.5a (WotLK)
+## Author: YourName
+## OptionalDeps: Blizzard_MacroUI
+## SavedVariables: 
+
+## Always load xml's before lua files
+
+
+AddonTemplate.xml
+AddonTemplate.lua
